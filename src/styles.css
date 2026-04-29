@@ -1,1 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --primary-color:#6200ee;
+    --secondary-color:#011210;
+    --primary-background-color:#4dc67f;
+    --secondary-background-color:#A7C3C0;
+    --primary-text-color:#140404;
+    --secondary-text-color:#fff;    
+}
+body{
+    background-color: var(--primary-background-color);
+    color: var(--primary-text-color);
+    font-family: "Google Sans", sans-serif;
+}
